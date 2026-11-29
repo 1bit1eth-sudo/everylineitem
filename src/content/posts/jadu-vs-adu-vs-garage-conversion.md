@@ -8,9 +8,10 @@ draft: false
 verifiedPublished: "27 Oct 2026"
 lastVerified: "27 Oct 2026"
 nextReview: "Jan 2027"
+ogImage: "https://everylineitem.com/images/pinterest/jadu-vs-adu-vs-garage-conversion.png"
 faqs:
   - question: "What is the cheapest way to add an ADU in California?"
-    answer: "A JADU (Junior ADU) is structurally cheapest — it lives inside your existing house, so site work, foundation, envelope, and landscaping phases nearly vanish, and every fee line (impact, school, utility connection) is $0 by law. A garage conversion runs about $190,000 for ~450 sq ft in LA County. A new detached 800 sq ft ADU is $320,000 in our baseline. But 'cheapest to build' is not 'cheapest per bedroom' or 'best rental income' — the table below compares all three."
+    answer: "A JADU (Junior ADU) is structurally cheapest — it lives inside your existing house, so site work, foundation, envelope, and landscaping phases nearly vanish, and every fee line (impact, school, utility connection) is $0 by law. A garage conversion runs about $190,000 for ~450 sq ft in LA County. A new detached 800 sq ft ADU is $320,000 in our baseline. But 'cheapest to build' is not 'cheapest per bedroom' or 'best rental income' — the comparison table on this page covers all three."
   - question: "What is the difference between a JADU and an ADU?"
     answer: "A JADU (Junior Accessory Dwelling Unit) is a small unit (max 500 sq ft) created entirely within the walls of an existing single-family home — typically a bedroom conversion with an efficiency kitchen. A standard ADU can be detached, attached, or converted, up to 800–1,200 sq ft depending on local rules. JADUs pay $0 in impact fees, school fees, and utility connection charges; ADUs over 500 sq ft (school) and 750 sq ft (impact) do not."
   - question: "Can I rent out a JADU?"
@@ -39,6 +40,30 @@ This page synthesizes our three existing deep-dives — the [800 sq ft detached 
 
 ¹No public agency publishes JADU construction costs. We do not invent one — see our [JADU post](/posts/jadu-cost-california/) for the honest structure.
 
+## The same six phases, three different shapes
+
+Every guide in this series prices the same six phases, so the three options line up row for row. The detached and garage figures are the published modeled medians from their guides (Los Angeles County, 2026). The JADU column is structural, not priced — no public agency publishes JADU construction costs, so the table shows where the money goes instead of inventing a total.
+
+| Phase | Detached ADU · 800 sq ft | Garage conversion · ~450 sq ft | JADU · ≤500 sq ft |
+| --- | --- | --- | --- |
+| Soft costs (design, permits, plan check) | $32,000 | $24,000 | Compressed — permit + plan check + deed-restriction recording |
+| Site work + foundation | $38,000 | $14,000 | ≈ $0 — existing foundation and slab |
+| Framing + structure | $48,000 | $22,000 | Minimal — partition walls, doorway openings |
+| Building envelope | $42,000 | $28,000 | Minimal — new exterior entry door |
+| Systems + interior | $147,000 | $85,000 | The cost center — efficiency kitchen, bathroom, electrical, HVAC tie-in |
+| Landscaping & hardscape | $13,000 | $17,000 (incl. parking replacement) | ≈ $0 — no site work |
+| **Total** | **$320,000** | **$190,000** | **No published total¹** |
+
+Two shapes jump out. On the garage conversion, site work and framing collapse — you reuse the slab and the shell — while envelope and parking hardscape grow: insulation, windows, fire separation, and replacing the stalls you just eliminated. On the JADU, three phases nearly vanish and everything concentrates in systems and interior plus compressed soft costs. The detached build is the only one that pays full price on all six rows.
+
+<img src="/images/pinterest/jadu-vs-adu-vs-garage-conversion.png" alt="JADU vs ADU vs garage conversion cost comparison — $320,000 vs $190,000 vs no fees" width="1000" height="1500" />
+
+*Pin this breakdown: right-click / long-press the image, or use the Pinterest share button.*
+
+### Permit time vs. build time
+
+The timeline row above hides the split that matters. On the detached ADU, nine to fourteen months from first drawing to final inspection, with actual construction at five to seven months — permitting is the least predictable segment. On the garage conversion, construction itself is commonly a few months once permits are in hand, but permitting and HOA review can dominate the calendar. The JADU is fastest at three to six months, because the scope is smallest and three phases do not exist.
+
 ## Why the per-square-foot lies
 
 The garage conversion costs **$422/sq ft** — more per foot than the detached ADU's $400. That number misleads. Conversions concentrate money in the expensive phases (systems, interior) while skipping the cheap ones (foundation, envelope). You pay more per foot for fewer feet. The total — $190,000 vs $320,000 — is what your bank account feels.
@@ -56,3 +81,17 @@ The JADU inverts this further: nearly every fee line is $0, three of six constru
 ## The bottom line
 
 $320,000, $190,000, or "no published total but nearly everything is $0" — the cheapest way to add a unit depends on what you are optimizing for. Total outlay: JADU. Rental income per dollar: detached ADU. Speed: JADU. Flexibility: detached. There is no universal winner, which is why the table exists.
+
+## Frequently asked questions
+
+**What is the cheapest way to add an ADU in California?**
+
+A JADU (Junior ADU) is structurally cheapest — it lives inside your existing house, so site work, foundation, envelope, and landscaping phases nearly vanish, and every fee line (impact, school, utility connection) is $0 by law. A garage conversion runs about $190,000 for ~450 sq ft in LA County. A new detached 800 sq ft ADU is $320,000 in our baseline. But 'cheapest to build' is not 'cheapest per bedroom' or 'best rental income' — the comparison table on this page covers all three.
+
+**What is the difference between a JADU and an ADU?**
+
+A JADU (Junior Accessory Dwelling Unit) is a small unit (max 500 sq ft) created entirely within the walls of an existing single-family home — typically a bedroom conversion with an efficiency kitchen. A standard ADU can be detached, attached, or converted, up to 800–1,200 sq ft depending on local rules. JADUs pay $0 in impact fees, school fees, and utility connection charges; ADUs over 500 sq ft (school) and 750 sq ft (impact) do not.
+
+**Can I rent out a JADU?**
+
+Yes, with one restriction: JADUs cannot be used for short-term rentals (under 30 days) under state law. Long-term rental is fully allowed. Standard ADUs have no state-level rental term restriction, though local ordinances and HOAs may add rules.
