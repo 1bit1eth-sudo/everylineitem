@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500">
+<rect width="1000" height="1500" fill="#212737"/>
+<rect width="1000" height="8" fill="#ff6b01"/>
+<text x="60" y="96" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">JADU vs ADU vs</text>
+<text x="60" y="152" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Garage Conversion</text>
+<text x="60" y="196" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#afb9ca">Three ways to add a unit · California 2026</text>
+<line x1="60" y1="226" x2="940" y2="226" stroke="#343f60" stroke-width="2"/>
+<rect x="60" y="256" width="880" height="104" rx="10" fill="#2d3550"/>
+<text x="84" y="304" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#eaedf3">Detached ADU · 800 sq ft</text>
+<text x="84" y="338" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">Total build · $400 / sq ft</text>
+<text x="916" y="318" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ff6b01">$320,000</text>
+<rect x="60" y="376" width="880" height="104" rx="10" fill="#283046"/>
+<text x="84" y="424" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#eaedf3">Garage conversion · ~450 sq ft</text>
+<text x="84" y="458" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">Total build · ~$422 / sq ft</text>
+<text x="916" y="438" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ff6b01">$190,000</text>
+<rect x="60" y="496" width="880" height="104" rx="10" fill="#2d3550"/>
+<text x="84" y="544" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#eaedf3">JADU · 500 sq ft max</text>
+<text x="84" y="578" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">Impact, school, utility — all $0</text>
+<text x="916" y="558" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ff6b01">$0 fees</text>
+<text x="60" y="676" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">No universal winner — pick the trade-off.</text>
+<text x="60" y="716" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#eaedf3">Cheapest total: JADU · Most rent: detached ADU</text>
+<text x="60" y="756" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#eaedf3">Fastest: JADU · Lowest cash for a bedroom: garage</text>
+<text x="60" y="836" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">Detached ADU and garage: modeled medians, LA County 2026</text>
+<text x="60" y="866" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">JADU: no official build total exists — fees are $0 by law</text>
+<rect x="0" y="1370" width="1000" height="130" fill="#1a1f2c"/>
+<line x1="60" y1="1370" x2="940" y2="1370" stroke="#ff6b01" stroke-width="4"/>
+<text x="60" y="1412" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ff6b01">Every Line Item</text>
+<text x="60" y="1448" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#afb9ca">everylineitem.com</text>
+<text x="940" y="1448" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">California ADU Costs · 2026</text>
+</svg>
