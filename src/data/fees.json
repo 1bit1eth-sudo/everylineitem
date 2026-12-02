@@ -68,7 +68,7 @@
       "valuation_psf": null,
       "valuation_basis": null,
       "fee_schedule_url": "https://www.encinitasca.gov/home/showpublisheddocument/12302/639033842795500000",
-      "last_verified": "3 Oct 2026",
+      "last_verified": "2026-12-01",
       "status": "verified"
     },
     {
@@ -2508,6 +2508,29 @@
       "status": "verified",
       "internal_notes": null,
       "notes": null
+    },
+    {
+      "item_id": "ENCINITAS-NEW-03",
+      "juris_id": "ENCINITAS",
+      "category": "impact",
+      "fee_name": "City development impact fees — ADU (single-family residential rate)",
+      "method": "per_sqft",
+      "rate_low": 27.55,
+      "rate_high": null,
+      "base": null,
+      "threshold": "ADU >750 sq ft, full ADU area",
+      "step": null,
+      "min_sqft": 751,
+      "max_sqft": null,
+      "applies_to": "all",
+      "source_url": "https://www.encinitasca.gov/home/showpublisheddocument/14188",
+      "source_note": "Citywide Development Impact Fee Nexus Study, Final May 2026 (adopted by Res. No. 2026-34, eff. 20 Jul 2026): Single Family Residential DIF $27.55/sq ft; $22,040 on an 800 sq ft ADU. Re-verified 1 Dec 2026 (quarterly re-verification): $27.55 confirmed as the adopted rate; the $20.58 figure appears nowhere in the resolution text.",
+      "effective_date": "2026-07-20",
+      "last_verified": "2026-12-01",
+      "confidence": "A",
+      "status": "verified",
+      "internal_notes": "2026-rule note: Gov. Code §66311.5(c)(1)(B) (pre-SB 1117) charges impact fees on ADUs over 750 sq ft proportionately to the primary dwelling; this row follows the site's per-sq-ft DIF convention (full ADU area x rate), as in Redlands FI-441-FI-450 and Santa Maria SANTA-MARIA-NEW-01. From 2027-01-01 SB 1117 charges only the area above 750 sq ft ($1,378 on an 800 sq ft ADU). Nexus Study text says ADUs '750 sq ft or larger' pay the full SFR rate x ADU sq ft; the site applies the ≤750 sq ft exemption per Gov. Code §66311.5, so min_sqft is 751. RTCIP (SANDAG) excluded — the Nexus Study states it was not included in this fee update.",
+      "notes": "Single Family Residential DIF $27.55/sq ft (Park Development $13.56 + Parkland Acquisition $3.70 + Traffic Mitigation $4.83 + Open Space Acquisition $0.78 + Recreational Trails $0.16 + Community Facilities $1.40 + Fire Mitigation $0.51 + Flood Control $1.30 + Program Administration $1.31). $0 at 750 sq ft or less under Gov. Code §66311.5. $22,040 on an 800 sq ft ADU; SB 1117 (eff. 2027-01-01): $1,378 (50 sq ft above 750)."
     },
     {
       "item_id": "FI-008",
