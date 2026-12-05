@@ -28,18 +28,18 @@ That spread is the entire thesis of this series in one table. Construction costs
 
 ## The ranking
 
-| Rank | City | Total (800 sq ft) | Per sq ft | School fee (800 sq ft) | Costliest fee line |
-| --- | --- | --- | --- | --- | --- |
-| 1 | Long Beach | **$313,000** | $391 | $4,304 | School $4,304 |
-| 2 | Sacramento | **$316,000** | $395 | $4,304 | School $4,304 |
-| 3 | Torrance | **$317,000** | $396 | $4,304 | School $4,304 |
-| 4 | Fullerton | **$318,000** | $398 | $4,304 | DIF ~$6,411* |
-| 5 | Garden Grove | **$318,000** | $398 | $4,136 | Permit ~$5,176* |
-| 6 | Glendale | **$318,000** | $398 | $4,304 | Permit ~$8,550* |
-| 7 | Anaheim | **$320,000** | $400 | $4,304 | DIF ~$10,411* |
-| 8 | Burbank | **$320,000** | $400 | $4,304 | Permit $3,692* |
-| 9 | Oakland | **$322,000** | $403 | $4,136 | Permit $12,800–$19,200 |
-| 10 | San Francisco | **$325,000** | $406 | $3,032 | Permit ~$19,500 |
+| Rank | City          | Total (800 sq ft) | Per sq ft | School fee (800 sq ft) | Costliest fee line     |
+| ---- | ------------- | ----------------- | --------- | ---------------------- | ---------------------- |
+| 1    | Long Beach    | **$313,000**      | $391      | $4,304                 | School $4,304          |
+| 2    | Sacramento    | **$316,000**      | $395      | $4,304                 | School $4,304          |
+| 3    | Torrance      | **$317,000**      | $396      | $4,304                 | School $4,304          |
+| 4    | Fullerton     | **$318,000**      | $398      | $4,304                 | DIF ~$6,411*           |
+| 5    | Garden Grove  | **$318,000**      | $398      | $4,136                 | Permit ~$5,176*        |
+| 6    | Glendale      | **$318,000**      | $398      | $4,304                 | Permit ~$8,550*        |
+| 7    | Anaheim       | **$320,000**      | $400      | $4,304                 | DIF ~$10,411*          |
+| 8    | Burbank       | **$320,000**      | $400      | $4,304                 | Permit $3,692*         |
+| 9    | Oakland       | **$322,000**      | $403      | $4,136                 | Permit $12,800–$19,200 |
+| 10   | San Francisco | **$325,000**      | $406      | $3,032                 | Permit ~$19,500        |
 
 \* Asterisked figures carry stated assumptions or unverified items — see each city's post for the full ledger.
 
