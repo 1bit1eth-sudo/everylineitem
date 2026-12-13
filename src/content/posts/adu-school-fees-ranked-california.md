@@ -12,7 +12,7 @@ faqs:
   - question: "Which California city has the lowest ADU school fee?"
     answer: "Pasadena, at $1,792 on an 800 sq ft ADU — $2.24 per square foot from Pasadena Unified (PUSD developer fee instructions, revised 7/1/2025). That is the lowest verified school fee across the 28 cities in this ranking."
   - question: "Which California city has the highest ADU school fee?"
-    answer: "Twelve cities tie at $4,304 on an 800 sq ft ADU — the $5.38/sq ft Level 1 cap. Campbell is one of them, reaching the cap by stacking two districts on the same parcel: Campbell Union (K-8) at $3.77 and Campbell Union High at $1.61. No city in this ranking exceeds the cap."
+    answer: "Thirteen cities tie at $4,304 on an 800 sq ft ADU — the $5.38/sq ft Level 1 cap. Campbell is one of them, reaching the cap by stacking two districts on the same parcel: Campbell Union (K-8) at $3.77 and Campbell Union High at $1.61. Sacramento joins the tier at the $5.38 SCUSD rate (CDD-0226, revised 9 Sep 2026). No city in this ranking exceeds the cap."
   - question: "Who sets ADU school fees — the city or the school district?"
     answer: "The school district. Under Education Code §17620, districts levy developer fees by board resolution, capped at the State Allocation Board's Level 1 maximum ($5.38/sq ft in 2026). Cities collect the fee at permit issuance as a pass-through and cannot waive it. That is why the ranking below ignores city limits."
   - question: "Do school fees change under SB 1117 on January 1, 2027?"
@@ -42,22 +42,22 @@ School district boundaries, not city limits, set your ADU school fee. We compare
 
 **7. Palo Alto — $3,832** ($4.79/sq ft; Palo Alto Unified, from audited district financials).
 
-**8. Sacramento — $4,104** ($5.13/sq ft; Sacramento City Unified).
+**8–12. $4,136 tier — Downey, Garden Grove, Oakland, Riverside, Salinas.** Five cities, identical to the dollar: the $5.17/sq ft SAB cap, the 2024-era standard. Downey cites a 2024 district rate through the city.
 
-**9–13. $4,136 tier — Downey, Garden Grove, Oakland, Riverside, Salinas.** Five cities, identical to the dollar: the $5.17/sq ft SAB cap, the 2024-era standard. Downey cites a 2024 district rate through the city.
+**13. Ontario — $4,192** ($5.24/sq ft).
 
-**14. Ontario — $4,192** ($5.24/sq ft).
+**14. Oxnard — $4,248** ($5.31/sq ft; Oxnard SD $3.55 adopted in Resolution No. 26-05, effective Oct 4, 2026, plus OUHSD ~$1.76 at its 2024 level — the only city in this ranking whose two districts sit on different cap vintages).
 
-**15. Oxnard — $4,248** ($5.31/sq ft; Oxnard SD $3.55 adopted in Resolution No. 26-05, effective Oct 4, 2026, plus OUHSD ~$1.76 at its 2024 level — the only city in this ranking whose two districts sit on different cap vintages).
+**15. Lancaster — $4,256** ($5.32/sq ft combined; Lancaster SD $3.98 + AVUHSD $1.34 — both districts confirmed 13 Nov 2026, within the $5.38 cap).
 
-**16. Lancaster — $4,256** ($5.32/sq ft combined; Lancaster SD $3.98 + AVUHSD $1.34 — both districts confirmed 13 Nov 2026, within the $5.38 cap).
-
-**17–28. $4,304 tier — Anaheim, Burbank\*, Campbell, Fullerton, Glendale, Long Beach, San Bernardino, San Jose, Santa Ana, Torrance, Fontana\*, Santa Maria\*.** Twelve cities at the 2026 SAB Level 1 maximum of $5.38/sq ft — the modal outcome in California. Campbell reaches the cap by stacking two districts (Campbell Union K-8 $3.77 + Campbell Union High $1.61); it ties the cap rather than breaking it. Notes: Burbank's $5.38 assumes Resolution 1-27 passed (unconfirmed; falls to $4,136 at the prior rate); Santa Maria's figure is the verified Level 1 rate (a conditional Level 2 of $7,984 was published but never verified against a current adopted resolution, so it is not the ranked figure).
+**16–28. $4,304 tier — Anaheim, Burbank\*, Campbell, Fullerton, Glendale, Long Beach, Sacramento, San Bernardino, San Jose, Santa Ana, Torrance, Fontana\*, Santa Maria\*.** Thirteen cities at the 2026 SAB Level 1 maximum of $5.38/sq ft — the modal outcome in California. Campbell reaches the cap by stacking two districts (Campbell Union K-8 $3.77 + Campbell Union High $1.61); it ties the cap rather than breaking it. Notes: Burbank's $5.38 assumes Resolution 1-27 passed (unconfirmed; falls to $4,136 at the prior rate); Santa Maria's figure is the verified Level 1 rate (a conditional Level 2 of $7,984 was published but never verified against a current adopted resolution, so it is not the ranked figure).
 
 
 **Unranked — Westminster.** The school fee could not be verified at publication: the city spans three to four districts and no current rate was found on any official district source. It is excluded from the total and marked "verify with city."
 
 > **Correction (14 Dec 2026):** An earlier edition of this ranking listed a Bellflower USD figure of $3,832 ($4.79/sq ft, labeled a 2022 rate) among Lakewood's district rates. Re-checking on 14 Dec 2026, Bellflower USD's official developer-fee page publishes no rate, and the last documented Bellflower rate we can source is $3.79/sq ft (FY2020-21, adopted July 2018) — too old to budget on. The $3,832 figure is withdrawn; Lakewood's #2 position, the 28-city count, and the $1,792–$4,304 range are unchanged. See [Corrections](/corrections/).
+
+> **Correction (14 Dec 2026):** Sacramento's school fee is **$4,304** ($5.38/sq ft, Sacramento City Unified; CDD-0226, revised 9 Sep 2026), not $4,104 ($5.13/sq ft). Sacramento moves from solo #8 into the $4,304 tier, the ranks below shift accordingly, and thirteen cities now tie at the Level 1 cap. See [Corrections](/corrections/).
 
 ## The boundary lottery, in three pictures
 

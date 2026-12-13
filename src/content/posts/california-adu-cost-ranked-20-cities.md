@@ -40,7 +40,7 @@ But read the asterisks first. Among the 15 cities with **firm totals**, the spre
 | 8 | Oceanside | **$311,000** | $389 | DIF $0 |
 | 9 | Long Beach | **$313,000** | $391 | School $4,304 |
 | 10 | Palo Alto | **~$313,000** | $391 | DIF ~$18,090 (FY27, proportional); permit ~$5,790 |
-| 11 | Sacramento | **$316,000** | $395 | School $4,104 |
+| 11 | Sacramento | **$316,000** | $395 | School $4,304 |
 | 12 | San Bernardino | **~$316,000\*** | $395 | Preliminary — see post |
 | 13 | Torrance | **$317,000** | $396 | DIF $2,243.47 (series low); school $4,304 |
 | 14 | Campbell | **~$318,000** | $398 | School ~$4,304 |
@@ -52,6 +52,8 @@ But read the asterisks first. Among the 15 cities with **firm totals**, the spre
 | 20 | San Diego | **$344,000** | $430 | Highest soft-cost stack in the series |
 
 \* Asterisked totals carry stated assumptions or unverified items — see each city's post for the full ledger. Palo Alto's total is marked without an asterisk because the correction is published, but the post notes remaining line items.
+
+> **Correction (14 Dec 2026):** Sacramento's school fee in the table is **$4,304** ($5.38/sq ft, Sacramento City Unified; CDD-0226, revised 9 Sep 2026), not $4,104. The $316,000 total and #11 rank are unchanged at published precision. See [Corrections](/corrections/).
 
 ## What changed since Day 25
 
