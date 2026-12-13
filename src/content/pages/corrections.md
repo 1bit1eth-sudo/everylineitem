@@ -32,6 +32,16 @@ The most valuable messages we get are from contractors and estimators telling us
 
 ## Change log
 
+### 14 December 2026 — Bellflower USD school fee withdrawn: $4.79/sq ft ($3,832) was unsupported
+
+**Changed:** Three posts carried a Bellflower USD school-fee figure of **$4.79/sq ft — $3,832 on an 800 sq ft ADU** — labeled a 2022 rate: the [Lakewood post](/posts/lakewood-adu-cost/), the [school-fee ranking](/posts/adu-school-fees-ranked-california/), and [ADU School Fees, Explained](/posts/adu-school-fees-explained/). The figure is withdrawn from all three. Lakewood's confirmed school fees are $2,376 (Paramount USD portion) and $4,304 (Long Beach USD portion); Bellflower USD and ABC USD parcels are now marked "verify with district," with no dollar figure stated. The ranking's 28-city count, Lakewood's #2 position, and the $1,792–$4,304 range do not change. The $3,832 figures for Palo Alto USD and Oceanside USD in the same posts are separate districts' sourced rates and are unchanged.
+
+**Reason:** The $4.79 Bellflower figure could not be sourced. A November 2026 investigation and a re-check of Bellflower USD's official developer-fee page on 14 Dec 2026 both found no current rate published — the page states the collection process and the certificate-of-compliance requirement, not a rate. The last documented Bellflower rate we can source is $3.79/sq ft (FY2020-21 annual report, adopted July 2018), too old to budget on. A number we cannot source does not stay on the site.
+
+**Source:** Bellflower Unified School District, Developer Fee page (re-checked 14 Dec 2026) — https://www.busd.k12.ca.us/departments/business-services/fiscal-services/developer-fee
+
+**Live:** 14 Dec 2026 (Lakewood post corrected earlier the same day; ranking, explainer, and this log entry in this update).
+
 ### 17 November 2026 — Encinitas school fee corrected: $3,832 → $4,304 (both districts now at the Level I cap)
 
 **Changed:** The Encinitas post's school fee is **$4,304**, not $3,832. Both districts serving Encinitas parcels have raised their rates since the post was published: Encinitas Union SD is $2.55/sq ft (as of July 1, 2026) and San Dieguito Union HSD is $2.83/sq ft (current page, superseding the older $2.52). Together they reach the 2026 SAB Level I maximum of $5.38/sq ft — $4,304 on an 800 sq ft ADU. The post's total stays ~$322,000 at published precision (phase sum $322,344; ~$403/sq ft), and the premium over the LA County baseline is now ~$2,300, not $2,000.
