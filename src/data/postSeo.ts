@@ -272,7 +272,7 @@ export const POST_SEO: Record<string, PostSeo> = {
   "lakewood-adu-cost": {
     title: "Lakewood ADU Fees 2026: School Fee Depends on Your Street",
     description:
-      "Lakewood spans four school districts: the same 800 sq ft ADU owes $2,376, $3,832, or $4,304 in school fees by parcel. Full phase-by-phase cost breakdown.",
+      "Lakewood spans four school districts: the same 800 sq ft ADU owes $2,376 or $4,304 in confirmed school fees by parcel. Full phase-by-phase cost breakdown.",
   },
   "long-beach-adu-cost": {
     title: "Long Beach ADU Fees 2026: The Third Way on Impact Fees",
