@@ -30,7 +30,7 @@ School district boundaries, not city limits, set your ADU school fee. We compare
 
 **1. Pasadena — $1,792** ($2.24/sq ft; Pasadena Unified, instructions revised 7/1/2025). The series low, verified.
 
-**2. Lakewood — $2,376** (one of four district rates; the same ADU owes $2,376, $3,832, or $4,304 depending on the parcel). Lakewood is the purest form of the boundary lottery: your street decides your tier.
+**2. Lakewood — $2,376** (the lowest of its confirmed district rates; the same ADU owes $2,376 in the Paramount USD portion and $4,304 in the Long Beach USD portion, while Bellflower USD and ABC USD publish no current rate we could confirm — verify with the district). Lakewood is the purest form of the boundary lottery: your street decides your tier.
 
 **3. Chula Vista — $2,408\*** (high-school district only confirmed; the elementary district's rate is unconfirmed and not counted).
 
@@ -56,6 +56,8 @@ School district boundaries, not city limits, set your ADU school fee. We compare
 
 
 **Unranked — Westminster.** The school fee could not be verified at publication: the city spans three to four districts and no current rate was found on any official district source. It is excluded from the total and marked "verify with city."
+
+> **Correction (14 Dec 2026):** An earlier edition of this ranking listed a Bellflower USD figure of $3,832 ($4.79/sq ft, labeled a 2022 rate) among Lakewood's district rates. Re-checking on 14 Dec 2026, Bellflower USD's official developer-fee page publishes no rate, and the last documented Bellflower rate we can source is $3.79/sq ft (FY2020-21, adopted July 2018) — too old to budget on. The $3,832 figure is withdrawn; Lakewood's #2 position, the 28-city count, and the $1,792–$4,304 range are unchanged. See [Corrections](/corrections/).
 
 ## The boundary lottery, in three pictures
 

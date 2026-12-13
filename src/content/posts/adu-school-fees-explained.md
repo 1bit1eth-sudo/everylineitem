@@ -83,7 +83,9 @@ The spread is $2,512 — from Pasadena's $1,792 to Campbell's $4,304 — on an i
 
 ## Why Lakewood is the interesting case
 
-Lakewood sits in **four** school districts. Depending on the parcel, the same 800 sq ft ADU owes $2,376 (Paramount USD), $3,832 (Bellflower USD, 2022 rate), or $4,304 (Long Beach USD) — a 2x spread inside one 9.5-square-mile city. It is the first multi-district case in the series, and the practical advice is blunt: **check your parcel's district before you budget**, because the city's fee schedule cannot tell you.
+Lakewood sits in **four** school districts. Depending on the parcel, the same 800 sq ft ADU owes $2,376 (Paramount USD) or $4,304 (Long Beach USD) in confirmed school fees — a nearly 2x spread inside one 9.5-square-mile city. The other two districts, Bellflower USD and ABC USD, publish no current rate we could confirm, so parcels there must verify with the district directly. It is the first multi-district case in the series, and the practical advice is blunt: **check your parcel's district before you budget**, because the city's fee schedule cannot tell you.
+
+> **Correction (14 Dec 2026):** An earlier edition of this post listed a Bellflower USD figure of $3,832 ($4.79/sq ft, labeled a 2022 rate). Re-checking on 14 Dec 2026, Bellflower USD's official developer-fee page publishes no rate, and the last documented Bellflower rate we can source is $3.79/sq ft (FY2020-21, adopted July 2018) — too old to budget on. The figure is withdrawn. See [Corrections](/corrections/).
 
 ## What SB 1117 does not do
 
