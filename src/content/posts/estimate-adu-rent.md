@@ -4,7 +4,7 @@ description: "Rent comps for ADUs, not apartments: how to sample Craigslist and 
 pubDatetime: 2026-12-08T01:00:00Z
 author: "Every Line Item"
 tags: ["guide", "rent", "adu-roi"]
-draft: false
+draft: true
 verifiedPublished: "8 Dec 2026"
 lastVerified: "8 Dec 2026"
 nextReview: "Mar 2027"

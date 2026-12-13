@@ -4,7 +4,7 @@ description: "Hayward's Adopted Master Fee Schedule FY2026-27 (effective July 1,
 pubDatetime: 2026-12-12T01:00:00Z
 author: "Every Line Item"
 tags: ["hayward", "impact fees", "adu cost", "alameda county", "2026"]
-draft: false
+draft: true
 verifiedPublished: "30 Oct 2026"
 lastVerified: "30 Oct 2026"
 nextReview: "Jan 2027"

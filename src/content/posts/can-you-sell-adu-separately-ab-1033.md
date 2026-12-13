@@ -4,7 +4,7 @@ description: "AB 1033 lets California cities and counties opt in to separate ADU
 pubDatetime: 2026-12-13T01:00:00Z
 author: "Every Line Item"
 tags: ["adu law", "ab 1033", "selling adu", "california", "2026"]
-draft: false
+draft: true
 verifiedPublished: "3 Nov 2026"
 lastVerified: "3 Nov 2026"
 nextReview: "Jan 2027"

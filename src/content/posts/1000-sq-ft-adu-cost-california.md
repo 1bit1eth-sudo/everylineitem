@@ -4,7 +4,7 @@ description: "A 1,000 sq ft detached ADU in California costs roughly $390,000–
 pubDatetime: 2026-12-09T01:00:00Z
 author: "Every Line Item"
 tags: ["adu cost", "california", "1000 sq ft", "impact fees", "2026"]
-draft: false
+draft: true
 series: ca-adu
 verifiedPublished: "9 Dec 2026"
 lastVerified: "4 Nov 2026"
