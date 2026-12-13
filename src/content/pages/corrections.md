@@ -42,6 +42,18 @@ The most valuable messages we get are from contractors and estimators telling us
 
 **Live:** 14 Dec 2026 (Lakewood post corrected earlier the same day; ranking, explainer, and this log entry in this update).
 
+### 14 December 2026 — Sacramento school fee corrected: $5.13/sq ft ($4,104) → $5.38/sq ft ($4,304); Fremont og image regenerated
+
+**Changed:** Sacramento City Unified's school developer fee is **$5.38/sq ft — $4,304 on an 800 sq ft ADU** — not $5.13 / $4,104. The stale figure is corrected in the [school-fee ranking](/posts/adu-school-fees-ranked-california/) (Sacramento moves from solo #8 into the $4,304 tier; thirteen cities now tie at the Level 1 cap and the ranks below shift), the [20-city ranking](/posts/california-adu-cost-ranked-20-cities/) (school-fee cell only; the $316,000 total and #11 rank are unchanged), [ADU School Fees, Explained](/posts/adu-school-fees-explained/) (row moved into the $5.38 tier; nine table districts now cluster at the cap), and the [Pasadena post](/posts/pasadena-adu-cost/) (the "most cities" comparison range is now $4,136–$4,304; Pasadena's own $1,792 fee is unchanged). The bid scanner's built-in fallback sample and the Sacramento and 10-city ranking og/Pinterest images are corrected to $4,304 as well; the Sacramento image's cliff and total are aligned to the current post ($5,347 cliff, $317,000 total). The 10-city ranking post itself was already corrected on 6 Dec 2026. Historical mentions of $4,104 remain only where they record the old figure itself — the 10-city correction note, the 7 Nov 2026 calculator-scope entry below, and the dated 11–12 Nov 2026 CSV snapshots — not as current claims.
+
+**Fremont image:** The [Fremont post's](/posts/fremont-adu-cost/) og/Pinterest image still carried the pre-verification figures ($314,000 total, $4,072 sewer at $5.09/sq ft, $3,832 school fee). It is regenerated from its SVG source with the post's current verified figures: **$316,000 total ($395/sq ft), $5,168 sewer capacity ($6.46/sq ft, USD Ordinance No. 35.24), $4,304 school fee ($5.38/sq ft)**, and $27,822 soft costs. The post text already carried these figures; only the image was stale.
+
+**Reason:** FI-134 was corrected to $5.38/sq ft on 13 Nov 2026 when the city's current school-fee schedule was read, and the Sacramento city post was updated then — but the cross-post citations, fallback data, and images above were written from the pre-correction $5.13 rate and never swept. The Fremont image predated the 13 Nov 2026 verification of the FUSD and USD rates.
+
+**Source:** [City of Sacramento CDD-0226 School District Impact Fees, revised 9 Sep 2026](https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Forms/CDD-0226_School-Disctrict-Impact-Fees.pdf) (SCUSD $5.38/sq ft; verified 13 Nov 2026, FI-134). Fremont: FUSD 2026 Fee Justification Study, Table E-1 ($5.38/sq ft, effective 24 May 2026) and Union Sanitary District Ordinance No. 35.24 ($6.46/sq ft, effective 1 Oct 2026), both verified 13 Nov 2026.
+
+**Live:** 14 Dec 2026.
+
 ### 17 November 2026 — Encinitas school fee corrected: $3,832 → $4,304 (both districts now at the Level I cap)
 
 **Changed:** The Encinitas post's school fee is **$4,304**, not $3,832. Both districts serving Encinitas parcels have raised their rates since the post was published: Encinitas Union SD is $2.55/sq ft (as of July 1, 2026) and San Dieguito Union HSD is $2.83/sq ft (current page, superseding the older $2.52). Together they reach the 2026 SAB Level I maximum of $5.38/sq ft — $4,304 on an 800 sq ft ADU. The post's total stays ~$322,000 at published precision (phase sum $322,344; ~$403/sq ft), and the premium over the LA County baseline is now ~$2,300, not $2,000.

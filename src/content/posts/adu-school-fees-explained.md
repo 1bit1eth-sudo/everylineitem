@@ -65,11 +65,11 @@ Every figure below is district rate × 800 sq ft, sourced from district document
 | Lakewood (Paramount USD portion) | Paramount USD | $2.97 | **$2,376** |
 | San Francisco | SFUSD | $3.79 | **$3,032** |
 | Palo Alto | Palo Alto USD | $4.79 | **$3,832** |
-| Sacramento | SCUSD | $5.13 | **$4,104** |
 | Garden Grove | GGUSD | $5.17 | **$4,136** |
 | Oakland | OUSD | $5.17 | **$4,136** |
 | Riverside | RUSD | $5.17 | **$4,136** |
 | Salinas | Salinas UHSD | $5.17 | **$4,136** |
+| Sacramento | SCUSD | $5.38 | **$4,304** |
 | Long Beach | LBUSD | $5.38 | **$4,304** |
 | Glendale | GUSD | $5.38 | **$4,304** |
 | Anaheim | AUHSD | $5.38 | **$4,304** |
@@ -79,7 +79,9 @@ Every figure below is district rate × 800 sq ft, sourced from district document
 | Fontana | FUSD | $5.38* | **$4,304** (vote unconfirmed) |
 | Campbell | CUHSD | $5.38 | **$4,304** |
 
-The spread is $2,512 — from Pasadena's $1,792 to Campbell's $4,304 — on an identical 800 sq ft box. Eight districts cluster at the $5.38 statutory maximum; the variance lives entirely in which districts have not yet adopted the latest SAB increase.
+The spread is $2,512 — from Pasadena's $1,792 to Campbell's $4,304 — on an identical 800 sq ft box. Nine districts cluster at the $5.38 statutory maximum; the variance lives entirely in which districts have not yet adopted the latest SAB increase.
+
+> **Correction (14 Dec 2026):** Sacramento's SCUSD rate in the table is **$5.38/sq ft — $4,304 on 800 sq ft** (CDD-0226, revised 9 Sep 2026), not $5.13 / $4,104. The row moves into the $5.38 tier, and nine districts in the table now cluster at the statutory maximum. See [Corrections](/corrections/).
 
 ## Why Lakewood is the interesting case
 
