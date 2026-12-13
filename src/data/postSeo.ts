@@ -210,9 +210,9 @@ export const POST_SEO: Record<string, PostSeo> = {
       "Fontana charges $20,563 per new single-family home in impact fees, but its free 738 sq ft ADU plan stays under the 750 sq ft cliff and pays $0.",
   },
   "free-adu-plans-california": {
-    title: "Free ADU Plans: 7 California Cities With Free Drawings",
+    title: "Free ADU Plans in California: 7 City Programs, Checked",
     description:
-      "Seven California cities offer pre-approved ADU plans — from Chula Vista's 12 SnapADU designs to Pasadena's free city-drawn prototypes.",
+      "Seven city ADU plan programs checked: five publish free plans, Fontana states no price, and Chula Vista needs fresh confirmation. Sizes and catches.",
   },
   "fremont-adu-cost": {
     title: "Fremont ADU Fees 2026: Zero DIF, $5,168 Sewer Line",
