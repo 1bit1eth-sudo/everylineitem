@@ -5,7 +5,7 @@ pubDatetime: 2026-12-14T01:00:00Z
 author: "Every Line Item"
 tags: ["adu law", "jadu", "owner occupancy", "rental rules", "california", "2026"]
 draft: false
-verifiedPublished: "9 Dec 2026"
+verifiedPublished: "14 Dec 2026"
 lastVerified: "3 Nov 2026"
 nextReview: "Jan 2027"
 ogImage: "https://everylineitem.com/images/pinterest/adu-jadu-occupancy-30-day-rental-rule.png"
@@ -20,7 +20,7 @@ faqs:
     answer: "Section 66333(c) requires recordation of a deed restriction that runs with the land and is filed with the permitting agency, covering two items: a prohibition on selling the JADU separately from the single-family residence (enforceable against future purchasers), and a restriction on the JADU's size and attributes. Owner-occupancy is not one of the deed restriction's items — it is an ordinance condition under subsection (b). No statewide recording fee figure exists in the statute; recordation is a county-recorder step, so check the county where the property sits. This post lists it as a cost item without an amount."
 ---
 
-> **Published:** 9 Dec 2026 · **Last verified:** 3 Nov 2026 · **Next review:** Jan 2027
+> **Published:** 14 Dec 2026 · **Last verified:** 3 Nov 2026 · **Next review:** Jan 2027
 > General information only — not legal advice. Every statutory sentence in this post was read from the California Legislative Information (leginfo) bill text; provisions we could not open on leginfo are not stated here. For the plain-English guide, see our [owner-occupancy rules](/posts/adu-owner-occupancy-rules/).
 
 Most ADU occupancy advice is paraphrase of paraphrase. This post is the opposite: the rules below are what the statute text actually says, with the two bills that wrote them — AB 976 for standard ADUs, AB 1154 for JADUs — and the places where the wording matters more than the summary.

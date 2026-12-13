@@ -4,7 +4,7 @@ description: "Milpitas's adopted Schedule of User and Regulatory Fees (effective
 pubDatetime: 2026-12-11T01:00:00Z
 author: "Every Line Item"
 tags: ["milpitas", "building permit", "adu cost", "santa clara county", "2026"]
-draft: false
+draft: true
 verifiedPublished: "30 Oct 2026"
 lastVerified: "30 Oct 2026"
 nextReview: "Jan 2027"

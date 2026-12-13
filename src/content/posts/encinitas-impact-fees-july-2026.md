@@ -4,7 +4,7 @@ description: "Resolution 2026-34 replaced Encinitas's impact fees with per-squar
 pubDatetime: 2026-12-10T01:00:00Z
 author: "Every Line Item"
 tags: ["encinitas", "impact fees", "adu cost", "san diego county", "2026"]
-draft: false
+draft: true
 verifiedPublished: "30 Oct 2026"
 lastVerified: "30 Oct 2026"
 nextReview: "Jan 2027"
