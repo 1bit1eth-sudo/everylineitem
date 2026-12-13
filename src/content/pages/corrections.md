@@ -32,6 +32,26 @@ The most valuable messages we get are from contractors and estimators telling us
 
 ## Change log
 
+### 14 December 2026 — Permit-timeline post corrected: corrections do not pause the 60-day clock; no prior 30-day completeness rule
+
+**Changed:** Two statutory claims in [How Long Does an ADU Permit Take?](/posts/adu-permit-timeline/) were wrong and are corrected. (1) The post said corrections cycles pause or restart portions of the 60-day decision clock. Gov. Code §66317 states one tolling rule — a delay the applicant requests — and corrections belong to the completeness mechanism that runs before the 60 days start; the statute does not say a corrections round restarts the decision clock. (2) The post said the 15-business-day completeness deadline was "previously 30 days." The completeness determination was added by SB 543 (Stats. 2025, Ch. 520, effective 1 January 2026); there was no prior 30-day version of this clock to shorten. The same update adds the appeal clock (§66317(d)(2), 60 business days), the deemed-complete consequence, the JADU deemed-approved gap (§66335), and a worked submittal-to-decision example. No fee figures change.
+
+**Reason:** Re-check of Gov. Code §66317 and §66335 against the statute text on 14 Dec 2026, during a scheduled reinforcement of the post. The earlier wording also contradicted our own [permit-clocks post](/posts/adu-permit-clocks-15-60-days/), which had the tolling rule right.
+
+**Source:** Gov. Code §66317(a)(2), (a)(3), (d)(2) and §66335, as amended by Stats. 2025, Ch. 520 (SB 543), effective 1 January 2026 — California Legislative Information: https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=66317
+
+**Live:** 14 Dec 2026.
+
+### 14 December 2026 — SB 1117 cliff post corrected: Anaheim impact fee ~$10,411 → $19,521; Fullerton, Glendale, Riverside rows removed
+
+**Changed:** The savings table in [On Jan 1, 2027, California Kills the 750 Sq Ft Cliff](/posts/sb-1117-kills-750-sq-ft-cliff/) listed Anaheim's 800 sq ft impact fees at **~$10,411**. The verified fee-index row for Anaheim (FI-120) is a flat development impact fee (police, fire, library, parks) of **$19,521** for units of 750 sq ft and up — so Anaheim's estimated SB 1117 saving at 800 sq ft is **~$18,301** ($19,521 → ~$1,220), not ~$9,750. The earlier **Fullerton (~$6,411), Glendale (up to $4,700), and Riverside (~$1,484)** rows are removed from the table: none of those figures is backed by a verified row in our fee index yet, and they will return only if and when the underlying rows are verified. An Encinitas row is added on its verified $27.55/sq ft rate ($22,040 → $1,378; saving $20,662). The introduction's threshold wording is also corrected: impact fees are $0 at 750 sq ft or under, and the cliff begins above 750 — the earlier text put the trigger at 750 itself.
+
+**Reason:** Row-by-row re-check of the table against verified fee-index rows on 14 Dec 2026, during a scheduled reinforcement of the post. The ~$10,411 Anaheim figure did not match FI-120 and could not be sourced to the city's current schedule; the three removed rows had no verified row behind them at all.
+
+**Source:** Fee index FI-120 (Anaheim development impact fees, flat $19,521 at 750 sq ft and up; City of Anaheim 2026 DIF Fee Schedule and DTA DIF Justification Study, 12 Feb 2026; verified 7 Oct 2026) — https://www.anaheim.net/DocumentCenter/View/69803/DIF-Fee-Schedule-Proposed. Encinitas: verified row ENCINITAS-NEW-03 ($27.55/sq ft, verified 1 Dec 2026).
+
+**Live:** 14 Dec 2026 (post corrected in the same update; this log entry follows it).
+
 ### 14 December 2026 — Bellflower USD school fee withdrawn: $4.79/sq ft ($3,832) was unsupported
 
 **Changed:** Three posts carried a Bellflower USD school-fee figure of **$4.79/sq ft — $3,832 on an 800 sq ft ADU** — labeled a 2022 rate: the [Lakewood post](/posts/lakewood-adu-cost/), the [school-fee ranking](/posts/adu-school-fees-ranked-california/), and [ADU School Fees, Explained](/posts/adu-school-fees-explained/). The figure is withdrawn from all three. Lakewood's confirmed school fees are $2,376 (Paramount USD portion) and $4,304 (Long Beach USD portion); Bellflower USD and ABC USD parcels are now marked "verify with district," with no dollar figure stated. The ranking's 28-city count, Lakewood's #2 position, and the $1,792–$4,304 range do not change. The $3,832 figures for Palo Alto USD and Oceanside USD in the same posts are separate districts' sourced rates and are unchanged.
