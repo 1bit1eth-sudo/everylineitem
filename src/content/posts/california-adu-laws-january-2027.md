@@ -6,8 +6,9 @@ author: "Every Line Item"
 tags: ["adu cost", "california", "legislation", "impact fees", "ab-956", "sb-1117", "2027"]
 draft: false
 verifiedPublished: "28 Oct 2026"
-lastVerified: "21 Oct 2026"
+lastVerified: "14 Dec 2026"
 nextReview: "Jan 2027"
+ogImage: "https://everylineitem.com/images/pinterest/california-adu-laws-january-2027.png"
 faqs:
   - question: "What ADU laws take effect in California on January 1, 2027?"
     answer: "Three that matter to ADU builders. AB 956 (Chapter 791) makes two detached ADUs per single-family lot a ministerial approval. SB 1117 (Chapter 809) re-bases local impact fees for up to two ADUs on only the square footage above 750. SB 1117 does not touch school developer fees or utility connection charges. SB 1196 also takes effect that day, but it is a utility-energization law, not a fee law — its binding deadlines arrive through a CPUC proceeding due by September 30, 2027."
@@ -17,12 +18,24 @@ faqs:
     answer: "No. SB 1196 amends the Public Utilities Code (§931, new §934.5), not the Government Code, and its final text never mentions accessory dwelling units. It orders the CPUC to set processing deadlines, defect-notice rules, and penalties for 'small energization projects' — new-meter-only service requests, a category most ADU hookups fall into — by September 30, 2027. One provision (§934.5(d)(5)) requires utilities to provide fee and upgrade-cost estimates up front: a transparency rule, not a fee change."
   - question: "Should I wait until 2027 to build my ADU?"
     answer: "On fees alone, waiting saves real money only where covered impact fees are large — five figures in the heaviest proportional cities, near zero where impact fees are already $0 under 750 sq ft or where the bill is dominated by school fees and utility charges, which do not change. AB 956's second-ADU right also starts January 1, 2027. Against that, construction pricing and your own timeline usually swamp a fee delta; the laws change the government lines of the budget, not the construction lines."
+  - question: "Does SB 1117 apply in charter cities, and what about a third ADU?"
+    answer: "Yes to charter cities: Section 2 of the chaptered bill declares the change a matter of statewide concern, so it applies to all cities, including charter cities. The excess-only basis covers up to two ADUs on a lot. A third ADU is outside Section 66311.5(c)(1)(B) and is billed under the prior proportional rule on its full area."
+  - question: "If I file my permit application in December 2026, do I get the new fee basis?"
+    answer: "The chaptered text of SB 1117 sets no special rule for applications already on file when the law takes effect on January 1, 2027, and cities may handle pending files differently. Do not assume either way: ask your city or county, in writing, which fee basis will apply to a December filing before you decide whether to wait."
 ---
-> **Published:** 28 Oct 2026 · **Last verified:** 21 Oct 2026 · **Next review:** Jan 2027
+> **Published:** 28 Oct 2026 · **Last verified:** 14 Dec 2026 · **Next review:** Jan 2027
 > Cost figures are re-checked against permit records quarterly. Changes are
 > logged in [Corrections](/corrections/).
 
 Three California laws land on ADU projects on January 1, 2027. Two of them rewrite your government fee bill. The third is routinely described as an ADU fee law and is not one — it is about how long the power company may take to energize your unit, and its real deadlines arrive nine months later. This hub is the short, sourced version of all three, with links to the deep dives and to your city's page.
+
+## The three laws at a glance
+
+| Law | Chapter (Statutes of 2026) | Takes effect | What changes for an ADU project | Changes your fee bill? |
+| --- | --- | --- | --- | --- |
+| AB 956 | Chapter 791 | January 1, 2027 | Two detached ADUs per single-family lot, ministerial approval (Gov. Code §66323(a)(2)) | Indirectly — a second unit means a second run through the fee table |
+| SB 1117 | Chapter 809 | January 1, 2027 | Covered impact fees for up to two ADUs charged only on area above 750 sq ft (Gov. Code §66311.5(c)(1)(B)) | Yes — covered impact fees only; school fees and connection/capacity charges excluded |
+| SB 1196 | Chapter 684 | January 1, 2027; CPUC deadlines due September 30, 2027 | Utility energization processing deadlines for small projects (Pub. Util. Code §§931, 934.5) | No — transparency and timing rules, not a fee change |
 
 ## AB 956 — two detached ADUs per lot, ministerially
 
@@ -50,6 +63,22 @@ Three California laws land on ADU projects on January 1, 2027. Two of them rewri
 
 **Why it is on this page.** Because "2027 ADU laws" roundups keep listing it next to the fee bills, and the difference matters for budgeting: the law takes effect January 1, 2027, but the deadlines and penalties that could actually shorten a hookup wait do not exist until the CPUC proceeding concludes, due September 30, 2027. Plan 2027 projects on the old energization timelines; treat anything faster as a bonus.
 
+## File before January 1, or after?
+
+The fee math turns on one question: how large are the covered impact fees where you are building? Encinitas is the clearest verified case in our index — a citywide development impact fee of **$27.55 per sq ft** (verified 1 Dec 2026; see the [Encinitas fee page](/fees/encinitas/)). Under the current rule an ADU over 750 sq ft is charged on its full area; from January 1, 2027, SB 1117 charges only the excess. Illustrations (not quotes):
+
+| ADU size | Encinitas impact fee, filed in 2026 | Same fee from January 1, 2027 | Difference |
+| --- | --- | --- | --- |
+| 750 sq ft | $0 (exempt at 750 and under) | $0 (no area above 750) | $0 |
+| 800 sq ft | 800 × $27.55 = $22,040 | 50 × $27.55 = $1,378 | $20,662 |
+| 1,000 sq ft | 1,000 × $27.55 = $27,550 | 250 × $27.55 = $6,888 | $20,662 |
+
+Two things follow from the arithmetic. First, at or under 750 sq ft nothing changes — the exemption already exists today, so there is no fee reason to wait. Second, above 750 sq ft the saving in a per-square-foot city is the rate times 750, whatever size you build: the first 750 sq ft simply stops being billed. In proportional-fee cities the shape is the same and the dollars differ — the Folsom worked example above falls from about $10,477 to roughly $40.
+
+What waiting does **not** change: school developer fees (Folsom's $8,208 at 800 sq ft is identical on January 2), water and sewer connection or capacity charges, permit and plan-check fees, and every construction line. If those dominate your government bill, the January 1 saving is small even where impact fees look dramatic in isolation.
+
+One open point to settle with your own city before deciding: the chaptered text of SB 1117 sets no special rule for applications already on file when the law takes effect. Ask, in writing, which fee basis a December filing will be charged under. Our [SB 1117 final checklist](/posts/sb-1117-final-checklist/) walks through the pre-filing questions, and the [SB 1117 hub](/sb-1117/) carries the city-by-city blocks.
+
 ## Your city, line by line
 
 Every jurisdiction page in the [fee index](/fees/) shows the current verified table and the January 1, 2027 block side by side. For whole-project budgets, start from the [city cost breakdowns](/posts/) or run your own square footage through the [fee calculator](/compare/).
@@ -57,7 +86,7 @@ Every jurisdiction page in the [fee index](/fees/) shows the current verified ta
 ## Sources
 
 - AB 956, Chapter 791 (2026) — enrolled text, California Legislative Information (Gov. Code §66323).
-- SB 1117, Chapter 809 (2026) — enrolled text, California Legislative Information (Gov. Code §66311.5).
+- SB 1117, Chapter 809 (2026) — chaptered text, California Legislative Information (Gov. Code §66311.5); approved and filed September 29, 2026. Chaptered text and the Encinitas ($27.55/sq ft) and Folsom school-fee ($10.26/sq ft) figures re-checked 14 Dec 2026.
 - SB 1196 (McNerney), Chapter 684, Statutes of 2026, approved September 27, 2026 — chaptered text, California Legislative Information (Public Utilities Code §§931, 934.5): https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1196
 
 ## Disclaimer

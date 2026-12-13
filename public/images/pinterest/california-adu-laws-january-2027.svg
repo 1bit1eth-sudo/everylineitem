@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500">
+<rect width="1000" height="1500" fill="#212737"/>
+<rect width="1000" height="8" fill="#ff6b01"/>
+<text x="60" y="96" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" fill="#ffffff">California ADU Laws</text>
+<text x="60" y="146" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#afb9ca">Three laws take effect January 1, 2027</text>
+<line x1="60" y1="186" x2="940" y2="186" stroke="#343f60" stroke-width="2"/>
+<rect x="60" y="216" width="880" height="230" rx="12" fill="#343f60"/>
+<text x="84" y="258" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">SB 1117: THE 800 SQ FT ADU, RE-BASED</text>
+<text x="84" y="348" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="60" font-weight="700" fill="#ff6b01">800 sq ft billed as 50</text>
+<text x="84" y="392" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">Covered impact fees apply only above 750 sq ft</text>
+<rect x="60" y="476" width="880" height="230" rx="12" fill="#2d3550"/>
+<text x="84" y="518" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">FOLSOM WORKED EXAMPLE: COVERED IMPACT FEES</text>
+<text x="84" y="608" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="72" font-weight="700" fill="#ff6b01">$10,477 to ~$40</text>
+<text x="84" y="652" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">Proportional-fee city example from the post</text>
+<text x="60" y="786" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">What else changes on Jan 1, 2027?</text>
+<text x="60" y="830" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#eaedf3">Two more laws, and one honest limit:</text>
+<line x1="60" y1="870" x2="940" y2="870" stroke="#343f60" stroke-width="2"/>
+<text x="60" y="924" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#afb9ca">THE THREE LAWS AT A GLANCE</text>
+<text x="60" y="980" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#eaedf3">AB 956: two detached ADUs per lot, ministerial</text>
+<text x="60" y="1020" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#eaedf3">SB 1117: first two ADUs, fees only above 750 sq ft</text>
+<text x="60" y="1060" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#eaedf3">SB 1196: utility hookup deadlines, not a fee law</text>
+<text x="60" y="1100" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#eaedf3">School fees + utility charges: NOT changed by SB 1117</text>
+<text x="60" y="1180" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">SB 1117 covers local impact fees only. School developer</text>
+<text x="60" y="1210" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">fees and water/sewer connection charges do not drop.</text>
+<rect x="0" y="1370" width="1000" height="130" fill="#1a1f2c"/>
+<line x1="60" y1="1370" x2="940" y2="1370" stroke="#ff6b01" stroke-width="4"/>
+<text x="60" y="1412" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ff6b01">Every Line Item</text>
+<text x="60" y="1448" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#afb9ca">everylineitem.com</text>
+<text x="940" y="1448" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">California ADU Costs &#183; 2026</text>
+</svg>
