@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500">
+<rect width="1000" height="1500" fill="#212737"/>
+<rect width="1000" height="8" fill="#ff6b01"/>
+<text x="60" y="96" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">How Long Does an ADU</text>
+<text x="60" y="158" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#ffffff">Permit Take?</text>
+<text x="60" y="206" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" fill="#afb9ca">15 business days · 60 days · 30 days — the clocks</text>
+<line x1="60" y1="240" x2="940" y2="240" stroke="#343f60" stroke-width="2"/>
+<rect x="60" y="270" width="430" height="170" rx="12" fill="#343f60"/>
+<text x="84" y="312" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">DECISION CLOCK (GOV. CODE 66317)</text>
+<text x="84" y="372" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#ff6b01">60 days</text>
+<text x="84" y="412" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">Deemed approved if missed</text>
+<rect x="510" y="270" width="430" height="170" rx="12" fill="#343f60"/>
+<text x="534" y="312" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">COMPLETENESS CHECK</text>
+<text x="534" y="372" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" fill="#ff6b01">15 bus. days</text>
+<text x="534" y="412" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">Deemed complete if missed</text>
+<text x="60" y="510" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ffffff">Submittal to decision, at the maximum</text>
+<text x="60" y="544" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#afb9ca">Illustrations (not quotes) — cities may decide faster</text>
+<text x="60" y="594" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#afb9ca">PATH</text>
+<text x="916" y="594" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#afb9ca">DECISION BY</text>
+<line x1="60" y1="610" x2="940" y2="610" stroke="#343f60" stroke-width="2"/>
+<rect x="60" y="624" width="880" height="104" rx="10" fill="#2d3550"/>
+<text x="84" y="672" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#eaedf3">Complete on first submittal</text>
+<text x="84" y="706" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">15 business days + 60 days</text>
+<text x="916" y="684" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">~day 81</text>
+<rect x="60" y="744" width="880" height="104" rx="10" fill="#283046"/>
+<text x="84" y="792" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#eaedf3">One incomplete round</text>
+<text x="84" y="826" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">Plus your 2–4 week cure time</text>
+<text x="916" y="804" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">~day 116–130</text>
+<rect x="60" y="864" width="880" height="104" rx="10" fill="#283046"/>
+<text x="84" y="912" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#eaedf3">Pre-approved plan, detached</text>
+<text x="84" y="946" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">30-day decision clock (AB 1332)</text>
+<text x="916" y="924" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">~day 51</text>
+<rect x="60" y="984" width="880" height="104" rx="10" fill="#283046"/>
+<text x="84" y="1032" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#eaedf3">Utility hookup after construction</text>
+<text x="84" y="1066" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">SB 1196 record: author + testimony</text>
+<text x="916" y="1044" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" fill="#eaedf3">up to 9–12 mo</text>
+<text x="60" y="1160" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#ff6b01">The quote says six months.</text>
+<text x="60" y="1200" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#eaedf3">Design, corrections, and issuance sit outside the clocks.</text>
+<text x="60" y="1270" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">Timeline guide, not legal advice</text>
+<text x="60" y="1300" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">Phase ranges are model estimates, not a quote</text>
+<rect x="0" y="1370" width="1000" height="130" fill="#1a1f2c"/>
+<line x1="60" y1="1370" x2="940" y2="1370" stroke="#ff6b01" stroke-width="4"/>
+<text x="60" y="1412" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ff6b01">Every Line Item</text>
+<text x="60" y="1448" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" fill="#afb9ca">everylineitem.com</text>
+<text x="940" y="1448" text-anchor="end" font-family="DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" fill="#afb9ca">California ADU Costs · 2026</text>
+</svg>
