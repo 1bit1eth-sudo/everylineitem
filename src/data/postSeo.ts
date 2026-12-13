@@ -122,7 +122,7 @@ export const POST_SEO: Record<string, PostSeo> = {
   "bay-area-adu-fees-ranked": {
     title: "Bay Area ADU Fees Ranked: Oakland, SF, Palo Alto, San Jose",
     description:
-      "The same 800 sq ft ADU, four Bay Area fee philosophies: Palo Alto ~$303,000 (corrected), Oakland $322,000, San Francisco $325,000, San Jose ~$400,000.",
+      "The same 800 sq ft ADU in four Bay Area cities, rebuilt from verified fee rows: Palo Alto $18,090 impact fee, Oakland and SF $0, San Jose's stack.",
   },
   "beverly-hills-adu-cost": {
     title: "Beverly Hills ADU Cost 2026: $305,000 Floor",
