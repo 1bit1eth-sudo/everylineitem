@@ -1,6 +1,21 @@
 {
   "entries": [
 {
+        "date": "2026-12-14",
+        "detail": "New post: ADU/JADU occupancy and the 30-day rental rule. Corrections and updates the same day, each recorded on /corrections/: Sacramento school fee $4,104 to $4,304 ($5.38/sq ft, CDD-0226 revised 9 Sep 2026) in the school-fee ranking, 20-city ranking, school-fees explainer and Pasadena post; Bay Area ranking rebuilt on verified rows only (Palo Alto $21,922, San Jose $10,676, San Francisco $10,547, Oakland $4,136 verified subtotals); SB 1117 cliff post savings table rebuilt on verified rows (Anaheim $19,521, Encinitas $22,040 to $1,378); permit-timeline, free-plans and January 2027 laws posts updated with correction notes. No fee rows added; verified rows unchanged. Homepage Videos already the two latest published Shorts (setbacks Nov 20, Santa Ana Nov 18).",
+        "headline": "Dec 14: occupancy and 30-day rental rules published; Sacramento school fee corrected to $4,304 across ranking posts",
+        "items_added": 0,
+        "jurisdictions": [
+          "Sacramento",
+          "Palo Alto",
+          "San Jose",
+          "San Francisco",
+          "Oakland",
+          "Anaheim",
+          "Encinitas"
+        ]
+    },
+{
         "date": "2026-12-02",
         "detail": "Encinitas: city development impact fees for ADUs verified at $27.55/sq ft (ENCINITAS-NEW-03) — Citywide Development Impact Fee Nexus Study, Final May 2026, adopted by Res. No. 2026-34, effective 20 Jul 2026 (Single Family Residential rate; Park Development $13.56 + Parkland Acquisition $3.70 + Traffic Mitigation $4.83 + Open Space Acquisition $0.78 + Recreational Trails $0.16 + Community Facilities $1.40 + Fire Mitigation $0.51 + Flood Control $1.30 + Program Administration $1.31). $22,040 on an 800 sq ft ADU; $0 at 750 sq ft or less under Gov. Code §66311.5. Matrix batch 5 (research 9 Oct 2026) item, unencoded until now — the batch-5 intake recorded only the $0 ADU fee waiver (FI-007); re-verified 1 Dec 2026 in the quarterly re-verification, which confirmed $27.55 as the adopted rate and found the $20.58 figure nowhere in the resolution text. SB 1117 (eff. 1 Jan 2027): $1,378 (50 sq ft above 750). RTCIP (SANDAG) excluded — the Nexus Study states it was not included in this fee update. Not encoded in this run: school fees (EUSD/SDUHSD split, PARTIAL in the batch-5 file — the 2024 increase adoption is unverified) and sewer capacity (proportional share unpublished). Encinitas verified rows 1 → 2, so the /fees/encinitas/ page reaches the 2-verified-rows threshold and its noindex lifts. Verified rows sitewide 659 → 660.",
         "headline": "Encinitas: city ADU development impact fees verified — $27.55/sq ft (was 1 verified row); city reaches 2 verified rows",
