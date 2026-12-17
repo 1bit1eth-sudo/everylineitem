@@ -4,7 +4,7 @@ description: "Connection and capacity charges are not impact fees, so the 750 sq
 pubDatetime: 2026-12-16T01:00:00Z
 author: "Every Line Item"
 tags: ["adu law", "utilities", "connection fees", "capacity charges", "sb 1117", "california", "2026"]
-draft: false
+draft: true
 verifiedPublished: "16 Dec 2026"
 lastVerified: "4 Nov 2026"
 nextReview: "Jan 2027"
