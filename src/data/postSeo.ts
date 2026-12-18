@@ -615,7 +615,7 @@ export const POST_SEO: Record<string, PostSeo> = {
   "calhfa-adu-grant-program-status": {
     title: "The CalHFA $40,000 ADU Grant Is Closed: What to Watch",
     description:
-      "California's $40,000 ADU grant is not open: CalHFA's latest round was fully allocated Dec 28, 2023, and no new round was posted as of Nov 4, 2026.",
+      "California's $40,000 ADU grant is not open: CalHFA's latest round was fully allocated Dec 28, 2023, and no new round was posted as of Dec 18, 2026.",
   },
   "redlands-adu-fees": {
     title: "Redlands ADU Fees 2026: One Square Foot Costs $6,563",
