@@ -72,7 +72,7 @@ A second mortgage for a fixed amount at a fixed rate. Predictable payments, less
 
 Before any loan: California's **CalHFA ADU Grant Program** provided **up to $40,000** for pre-development costs — architectural designs, site surveys, soil reports, permits, and related soft costs. Eligibility targeted low- to moderate-income homeowners building on their primary residence.
 
-What it didn't do: fund construction. Think of it as erasing Phase 1's soft-cost hurdle — the $20,000–$40,000 of permits, fees, and design this series documents — so the loan only needed to cover the build. The latest funding round was fully allocated on December 28, 2023, and CalHFA has posted no new round as of November 2026, so do not count on the grant in your budget. Sign up for CalHFA's ADU eNews updates if you want to hear first if funding returns.
+What it didn't do: fund construction. Think of it as erasing Phase 1's soft-cost hurdle — the $20,000–$40,000 of permits, fees, and design this series documents — so the loan only needed to cover the build. The latest funding round was fully allocated on December 28, 2023, and CalHFA has posted no new round as of December 18, 2026, so do not count on the grant in your budget. Sign up for CalHFA's ADU eNews updates if you want to hear first if funding returns.
 
 ## The decision matrix
 
@@ -104,5 +104,5 @@ Model estimate, not a quote. Rate ranges are 2026 published lender and industry 
 
 ## Sources
 
-- CalHFA ADU Grant Program — [calhfa.ca.gov/adu](https://www.calhfa.ca.gov/adu/) (checked 7 Nov 2026: latest round fully allocated 28 Dec 2023, no new round posted)
+- CalHFA ADU Grant Program — [calhfa.ca.gov/adu](https://www.calhfa.ca.gov/adu/) (checked 18 Dec 2026: latest round fully allocated 28 Dec 2023, no new round posted)
 - Freddie Mac Primary Mortgage Market Survey — [freddiemac.com/pmms](https://www.freddiemac.com/pmms) (30-year fixed average 7.18%, week ending 5 Nov 2026)
