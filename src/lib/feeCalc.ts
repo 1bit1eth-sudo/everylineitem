@@ -826,11 +826,11 @@ export function jurisBadgeHTML(status: string): string {
     "ml-2 inline-block rounded-full px-2 py-0.5 align-middle text-xs font-medium";
   switch (status) {
     case "to_verify":
-      return `<span class="${base} bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-200">Verifying</span>`;
+      return ` <span class="${base} bg-amber-100 text-amber-800 dark:bg-amber-900/40 dark:text-amber-200">Verifying</span>`;
     case "conflict":
-      return `<span class="${base} bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-200">Figures under review</span>`;
+      return ` <span class="${base} bg-red-100 text-red-800 dark:bg-red-900/40 dark:text-red-200">Figures under review</span>`;
     case "illustrative":
-      return `<span class="${base} bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200">Illustrative</span>`;
+      return ` <span class="${base} bg-sky-100 text-sky-800 dark:bg-sky-900/40 dark:text-sky-200">Illustrative</span>`;
     default:
       return "";
   }
@@ -838,7 +838,7 @@ export function jurisBadgeHTML(status: string): string {
 
 function itemBadgeHTML(status: string): string {
   if (status === "to_verify" || status === "conflict") {
-    return `<span class="ml-1 inline-block rounded-full bg-amber-100 px-1.5 py-px align-middle text-[0.65rem] font-medium text-amber-800 dark:bg-amber-900/40 dark:text-amber-200">verifying</span>`;
+    return ` <span class="ml-1 inline-block rounded-full bg-amber-100 px-1.5 py-px align-middle text-[0.65rem] font-medium text-amber-800 dark:bg-amber-900/40 dark:text-amber-200">verifying</span>`;
   }
   return "";
 }

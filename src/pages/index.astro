@@ -394,7 +394,7 @@ const homeFaqs: { q: string; a: string; href: string; label: string }[] = [
   },
   {
     q: "How often is the data updated?",
-    a: "Every fee line is re-checked against its official source on a published quarterly schedule, and the next full re-verification is December 2026. Changes are logged in the public change log, newest first, with the date each figure was last checked.",
+    a: "Every fee line is re-checked against its official source on a published quarterly schedule. The last full re-verification was December 2026; the next is March 2027. Changes are logged in the public change log, newest first, with the date each figure was last checked.",
     href: "/changes/",
     label: "See what changed",
   },
@@ -410,8 +410,12 @@ const homeFaqPage = {
   })),
 };
 
+// Latest dates use Asia/Seoul to match the What changed log and the
+// publication ledger (posts publish on KST mornings). America/Los_Angeles
+// rendered every Latest date one day earlier than the changelog entry for
+// the same post.
 const formatShortDate = (d: string | Date) =>
-  dayjs(d).tz("America/Los_Angeles").format("MMM D, YYYY");
+  dayjs(d).tz("Asia/Seoul").format("MMM D, YYYY");
 ---
 
 <Layout title={homeTitle} description={homeDescription} ogImage={homeOgImage}>
@@ -646,9 +650,9 @@ const formatShortDate = (d: string | Date) =>
           <p class="mt-1 text-sm opacity-70">Each fee rate is checked against the document that set it. Dollar totals are computed from those verified rates for our standard 800 sq ft ADU, with the assumption shown; charges we cannot verify are left out. Construction costs are modeled separately and labeled as such on the quote checker.</p>
         </div>
         <div class="border-border rounded-lg border p-4">
-          <div class="text-3xl font-bold tabular-nums">Dec 2026</div>
+          <div class="text-3xl font-bold tabular-nums">Mar 2027</div>
           <div class="mt-1 text-sm font-semibold">Next full re-verification</div>
-          <p class="mt-1 text-sm opacity-70">Fees change every fiscal year. We re-check every line on a schedule we publish in advance.</p>
+          <p class="mt-1 text-sm opacity-70">Fees change every fiscal year. We re-check every line quarterly, on a schedule we publish in advance. Last full pass: December 2026.</p>
         </div>
         <div class="border-border rounded-lg border p-4">
           <div class="text-3xl font-bold tabular-nums">0</div>

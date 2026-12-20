@@ -159,6 +159,16 @@ const cliffLow = isAreaJuris
   ? Math.min(...cliffByArea.map(c => c.amount))
   : cliffAmount;
 const showCliff = cliffAmount > 0;
+// A verified impact row can legitimately total $0 (Berkeley FI-176: the
+// city does not assess impact fees on ADUs). That is different from having
+// no verified impact rows at all — the cliff box must not claim "no
+// verified impact fees on file" when the table below shows a verified $0.
+const hasVerifiedImpactRows = (feesData as any).fee_items.some(
+  (i: { juris_id: string; status: string; category: string }) =>
+    i.juris_id === juris.juris_id &&
+    i.status === "verified" &&
+    i.category === "impact"
+);
 const cliffDisplay = isAreaJuris && cliffLow !== cliffAmount
   ? `${fmtUSD(cliffLow)}–${fmtUSD(cliffAmount)}`
   : fmtUSD(cliffAmount);
@@ -310,7 +320,7 @@ const faqSchema = {
       {lastVerifiedISO && (
         <> Last verified {formatVerified(lastVerifiedISO)}.</>
       )}{" "}
-      Fees are re-verified on a rolling schedule (next full pass Dec 2026).{" "}
+      Fees are re-verified on a quarterly schedule (last full pass Dec 2026, next Mar 2027).{" "}
       {/^https?:\/\//.test(juris.fee_schedule_url ?? "") && (
         <>
           <a
@@ -388,12 +398,14 @@ const faqSchema = {
           <div class="border border-border rounded-lg p-4">
             <p class="text-sm opacity-60">The 750 sq ft cliff</p>
             <p class="mt-1 text-2xl font-bold tabular-nums">
-              {showCliff ? cliffDisplay : "$0*"}
+              {showCliff ? cliffDisplay : hasVerifiedImpactRows ? "$0" : "$0*"}
             </p>
             <p class="mt-1 text-sm opacity-60">
               {showCliff
                 ? `impact fees at 751 sq ft${isAreaJuris ? ", by area" : ""} — $0 at 750 sq ft by state law`
-                : `no verified impact fees on file yet`}
+                : hasVerifiedImpactRows
+                  ? `verified impact fees are $0 here — no cliff at 751 sq ft`
+                  : `no verified impact fees on file yet`}
             </p>
           </div>
           <div class="border border-border rounded-lg p-4">
