@@ -1,11 +1,11 @@
 ---
 title: "How to Estimate Your ADU's Rent (Before You Build)"
 description: "Rent comps for ADUs, not apartments: how to sample Craigslist and Zillow, adjust for utilities and parking, and reality-check with the 1% rule. A worked example with labeled assumptions."
-pubDatetime: 2026-12-08T01:00:00Z
+pubDatetime: 2026-12-19T21:00:00Z
 author: "Every Line Item"
 tags: ["guide", "rent", "adu-roi"]
-draft: true
-verifiedPublished: "8 Dec 2026"
+draft: false
+verifiedPublished: "20 Dec 2026"
 lastVerified: "8 Dec 2026"
 nextReview: "Mar 2027"
 faqs:
@@ -19,7 +19,7 @@ faqs:
     answer: "Zillow, Craigslist, Apartments.com, and Facebook Marketplace — search 'in-law,' 'guest house,' 'back house,' and 'ADU' alongside standard filters. Record advertised rents as a starting point, not a conclusion; listings show asking rents, not signed leases."
 ---
 
-> **Published:** 8 Dec 2026 · **Last verified:** 8 Dec 2026 · **Next review:** Mar 2027
+> **Published:** 20 Dec 2026 · **Last verified:** 8 Dec 2026 · **Next review:** Mar 2027
 > Companion to [ADU Rent Payback in California](/posts/adu-rent-payback-roi-california/) — that post does the payback math; this one builds the rent number that goes into it. **Not financial or investment advice.** Rents are local and move; verify everything below against your own market.
 
 Every ROI spreadsheet starts with one invented number: the rent. This post replaces the invention with a method — comparable ADUs, sampled properly, adjusted honestly, and reality-checked against the 1% rule. The worked example at the end uses **labeled hypothetical assumptions**, not scraped listings. Your job is to rerun it with real comps from your neighborhood.
