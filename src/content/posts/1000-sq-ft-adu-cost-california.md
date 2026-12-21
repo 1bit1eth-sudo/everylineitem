@@ -1,12 +1,12 @@
 ---
 title: "1,000 Sq Ft ADU Cost California 2026: 25% Bigger, Not 25% More Expensive"
 description: "A 1,000 sq ft detached ADU in California costs roughly $390,000–$420,000 in 2026 — about $392,000 on the same LA County site where 800 sq ft runs $320,000. The difference is fees: crossing 750 sq ft turns impact fees on, and school fees hit the full area above 500 sq ft. SB 1117 changes the math on January 1, 2027."
-pubDatetime: 2026-12-09T01:00:00Z
+pubDatetime: 2026-12-20T21:00:00Z
 author: "Every Line Item"
 tags: ["adu cost", "california", "1000 sq ft", "impact fees", "2026"]
-draft: true
+draft: false
 series: ca-adu
-verifiedPublished: "9 Dec 2026"
+verifiedPublished: "21 Dec 2026"
 lastVerified: "4 Nov 2026"
 nextReview: "Jan 2027"
 faqs:
@@ -18,7 +18,7 @@ faqs:
     answer: "Above 500 sq ft, school developer fees apply to the full area, not just the excess over 500. At the 2026 Level I cap of $5.38 per sq ft, a 1,000 sq ft ADU faces up to $5,380 — but the district's adopted rate may be lower, so check the district's own schedule."
 ---
 
-> **Published:** 9 Dec 2026 · **Last verified:** 4 Nov 2026 · **Next review:** Jan 2027
+> **Published:** 21 Dec 2026 · **Last verified:** 4 Nov 2026 · **Next review:** Jan 2027
 > Cost figures are a planning model scaled from our 800 sq ft benchmark, not a bid. Fee rules are from the sources below. Changes are logged in [Corrections](/corrections/). How we verify figures is on our [Methodology](/methodology/) page.
 
 25% bigger, but not 25% more expensive. The difference is fees.
