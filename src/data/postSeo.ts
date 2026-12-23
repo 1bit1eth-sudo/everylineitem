@@ -200,9 +200,9 @@ export const POST_SEO: Record<string, PostSeo> = {
       "An 800 sq ft detached ADU in Downey priced phase by phase: $311,000. Impact fees are waived under 750 sq ft; permits reach ~$4,972 on a $150,000 valuation.",
   },
   "encinitas-adu-cost": {
-    title: "Encinitas ADU Cost 2026: $322,000 and a $20,663 Cliff",
+    title: "Encinitas ADU Cost 2026: $322,000 and a $20,690 Cliff",
     description:
-      "800 sq ft detached ADU in Encinitas: ~$322,000 total. A 749 sq ft ADU pays $0 DIF; a 750 sq ft ADU pays $20,663. Phase-by-phase breakdown.",
+      "800 sq ft detached ADU in Encinitas: ~$322,000 total. A 750 sq ft ADU pays $0 DIF; a 751 sq ft ADU pays $20,690. Phase-by-phase breakdown.",
   },
   "fontana-adu-cost": {
     title: "Fontana ADU Fees 2026: $20,563 and a 738 Sq Ft Loophole",
@@ -580,7 +580,7 @@ export const POST_SEO: Record<string, PostSeo> = {
   "encinitas-impact-fees-july-2026": {
     title: "Encinitas Impact Fees Since July 20, 2026: 800 Sq Ft ADU",
     description:
-      "Resolution 2026-34 set per-square-foot impact fees in Encinitas from July 20, 2026. Under 750 sq ft pays $0; 800 sq ft owes $16,464 plus 5% admin, or more.",
+      "Resolution 2026-34 set Encinitas impact fees per square foot from July 20, 2026: $0 at 750 sq ft or less, $22,040 for 800 sq ft at $27.55/sq ft.",
   },
   "milpitas-building-fees-november-2026": {
     title: "Milpitas ADU Building Fees, Effective November 2, 2026",

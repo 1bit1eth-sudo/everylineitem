@@ -1,6 +1,6 @@
 ---
-title: "Encinitas ADU Cost 2026: $322,000 and a $20,663 Cliff"
-description: "800 sq ft detached ADU in Encinitas: ~$322,000 total. A 749 sq ft ADU pays $0 DIF; a 750 sq ft ADU pays $20,663. Phase-by-phase breakdown."
+title: "Encinitas ADU Cost 2026: $322,000 and a $20,690 Cliff"
+description: "800 sq ft detached ADU in Encinitas: ~$322,000 total. A 750 sq ft ADU pays $0 DIF; a 751 sq ft ADU pays $20,690. Phase-by-phase breakdown."
 pubDatetime: 2026-10-11T01:00:00Z
 author: "Every Line Item"
 tags: ["adu cost", "encinitas", "california", "permit fees", "2026"]
@@ -19,12 +19,12 @@ keyFacts:
   impactFee: "$22,040 ($27.55/sq ft)"
   sewerWater: "Proportional* (unconfirmed)"
   freePlans: "8 PRADU designs"
-  cliff750: "Yes — $20,663 cliff"
+  cliff750: "Yes — $20,690 cliff"
 faqs:
   - question: "How much does an ADU cost in Encinitas in 2026?"
     answer: "About $322,000 for an 800 sq ft detached, single-story, new-construction unit with mid-grade finishes — roughly $403 per square foot. The dominant line is the city's development impact fee: $22,040 at $27.55 per square foot, adopted July 2026. The building permit and plan check are waived for ADUs, and the city gives away eight free pre-approved plans. Sewer capacity charges apply proportionally but the per-ADU amount is unconfirmed; water connection fees depend on the serving district and meter. Construction phases 2–6 are carried from the Los Angeles County baseline."
   - question: "What is the 750 sq ft cliff in Encinitas?"
-    answer: "It is the sharpest in this series. Encinitas's July 2026 DIF overhaul set the single-family impact fee at $27.55 per square foot, and ADUs of 750 sq ft or more pay that rate on their entire square footage. A 749 sq ft ADU pays $0 in city impact fees; a 750 sq ft ADU pays $20,662.50 — a cliff of over $20,000 on a single square foot. This is the state-law baseline structure, not SB 1117's marginal math; SB 1117 takes effect January 2027 and would limit the fee to square footage above 750."
+    answer: "It is the sharpest in this series. Encinitas's July 2026 DIF overhaul set the single-family impact fee at $27.55 per square foot, and ADUs over 750 sq ft pay that rate on their entire square footage. A 750 sq ft ADU pays $0 in city impact fees (Gov. Code section 66311.5(c)(1) bars impact fees at 750 sq ft or less); a 751 sq ft ADU pays $20,690.05 — a cliff of over $20,000 on a single square foot. This is the state-law baseline structure, not SB 1117's marginal math; SB 1117 takes effect January 2027 and would limit the fee to square footage above 750."
   - question: "Does Encinitas waive ADU permit fees?"
     answer: "Yes — as of the city's January 2026 ADU/JADU Guide, all Development Services Department fees are waived for ADUs, covering the building permit and plan check. Council members discussed ending the waivers during the 2026 fee-update process, but no vote to end them appears in official records. Re-verify before budgeting; the January 2027 quarterly review will check the current status."
   - question: "Does Encinitas have free ADU plans?"
@@ -34,11 +34,11 @@ faqs:
 > Cost figures are re-checked against permit records quarterly. Changes are
 > logged in [Corrections](/corrections/).
 
-A 749 sq ft ADU in Encinitas pays **$0** in city impact fees. A 750 sq ft ADU pays **$20,662.50**. One square foot, twenty thousand dollars — the sharpest 750 cliff this series has found, and it landed in July 2026 when the city overhauled its development impact fee schedule.
+A 750 sq ft ADU in Encinitas pays **$0** in city impact fees. A 751 sq ft ADU pays **$20,690**. One square foot, twenty thousand dollars — the sharpest 750 cliff this series has found, and it landed in July 2026 when the city overhauled its development impact fee schedule.
 
-The arithmetic is brutal and simple. On May 20, 2026, the Encinitas City Council adopted Resolution No. 2026-34, implementing a new Citywide Impact Fee Nexus Study that set the single-family residential DIF at **$27.55 per square foot** — driven largely by a $13.56 park development fee. The study's ADU section (p. 104) states the rule plainly: ADUs under 750 sq ft pay no city impact fees; ADUs of 750 sq ft or more are charged the full single-family rate times the ADU's square footage. For an 800 sq ft ADU: 800 × $27.55 = **$22,040**. That single line is 7% of the total build cost and the largest fee line in this post by a factor of five.
+The arithmetic is brutal and simple. On May 20, 2026, the Encinitas City Council adopted Resolution No. 2026-34, implementing a new Citywide Impact Fee Nexus Study that set the single-family residential DIF at **$27.55 per square foot** — driven largely by a $13.56 park development fee. The study's ADU section (p. 104) says ADUs under 750 sq ft pay no city impact fees and larger ADUs are charged the single-family rate times the ADU's square footage; state law (Gov. Code section 66311.5(c)(1)) extends the exemption to exactly 750 sq ft, so the charge starts at 751 sq ft. For an 800 sq ft ADU: 800 × $27.55 = **$22,040**. That single line is 7% of the total build cost and the largest fee line in this post by a factor of five.
 
-Here is the paradox that makes Encinitas worth studying. The same city that built a $20,663 cliff also waives **all** Development Services permit fees for ADUs — the January 2026 ADU/JADU Guide states it outright — and gives away **eight free pre-approved plans** through its PRADU program. Free plans, $0 permit, $22,040 in impact fees. The practical effect: 749 sq ft is the de facto design ceiling in Encinitas, and the city knows it.
+Here is the paradox that makes Encinitas worth studying. The same city that built a $20,690 cliff also waives **all** Development Services permit fees for ADUs — the January 2026 ADU/JADU Guide states it outright — and gives away **eight free pre-approved plans** through its PRADU program. Free plans, $0 permit, $22,040 in impact fees. The practical effect: 750 sq ft is the de facto design ceiling in Encinitas, and the city knows it.
 
 Three items sit unconfirmed underneath the ~$322,000 total: the proportional sewer capacity share (the ADU Guide says hookup fees apply "proportionate to the burden" but publishes no per-ADU figure), the water connection fee (Encinitas is served by multiple water districts; no city-wide schedule exists), and the SANDAG RTCIP arterial fee (the Nexus Study says it "remains in effect as is" without publishing an ADU amount). Construction phases 2–6 are carried from the Los Angeles County baseline; Encinitas does not publish phase-level construction costs.
 
@@ -54,7 +54,7 @@ Three items sit unconfirmed underneath the ~$322,000 total: the proportional sew
 | School district fees (EUSD + SDUHSD) | **$4,304** |
 | Sewer capacity charge | **Proportional* (amount unconfirmed)** |
 | Free pre-approved plans | **8 PRADU designs** |
-| 750 sq ft cliff | **Yes — $20,663 on one sq ft** |
+| 750 sq ft cliff | **Yes — $20,690 on the 751st sq ft** |
 
 ## The full line-item breakdown
 
@@ -104,7 +104,7 @@ The ~$2,300 premium over the baseline is the DIF line doing all the work: $22,04
 
 ## A note on SB 1117
 
-Signed September 2026, effective January 2027: for a homeowner's first two ADUs, impact fees may apply only to square footage above 750, calculated marginally. See the full comparison at [Encinitas: 2026 vs 2027, line by line](/sb-1117/encinitas/). Encinitas's current structure — full $27.55 rate on the entire unit once it hits 750 — is the state-law baseline that SB 1117 replaces. Under SB 1117, an 800 sq ft ADU would owe DIF on 50 sq ft, not 800: roughly $1,378 instead of $22,040. That is a ~$20,600 swing hanging on a January 1 effective date. We found no mention of SB 1117 in city materials; the January 2027 quarterly review will check for a revised fee schedule. School fees are outside SB 1117's impact-fee definition and stay at $4,304.
+Signed September 2026, effective January 2027: for a homeowner's first two ADUs, impact fees may apply only to square footage above 750, calculated marginally. See the full comparison at [Encinitas: 2026 vs 2027, line by line](/sb-1117/encinitas/). Encinitas's current structure — full $27.55 rate on the entire unit once it passes 750 — is the state-law baseline that SB 1117 replaces. Under SB 1117, an 800 sq ft ADU would owe DIF on 50 sq ft, not 800: roughly $1,378 instead of $22,040. That is a ~$20,600 swing hanging on a January 1 effective date. We found no mention of SB 1117 in city materials; the January 2027 quarterly review will check for a revised fee schedule. School fees are outside SB 1117's impact-fee definition and stay at $4,304.
 
 ## Sources
 
