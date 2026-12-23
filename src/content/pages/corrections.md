@@ -32,6 +32,16 @@ The most valuable messages we get are from contractors and estimators telling us
 
 ## Change log
 
+### 23 December 2026 — Encinitas cliff corrected: $0 at 750 sq ft, $20,690 at 751 (was $20,663 at 750)
+
+**Changed:** [Encinitas ADU Cost 2026](/posts/encinitas-adu-cost/) put the city impact-fee cliff at 750 sq ft: a 749 sq ft ADU paying $0 and a 750 sq ft ADU paying $20,662.50. That threshold was wrong. Government Code section 66311.5(c)(1) bars impact fees on an ADU with 750 square feet of interior livable space or less, so the charge starts at 751 sq ft: 751 × $27.55 = **$20,690**. The title, description, key facts, FAQ, opening, and cliff table now read $20,690 at 751 sq ft, and the de facto design ceiling is 750 sq ft, not 749. The 800 sq ft figures ($22,040 DIF, ~$322,000 total) do not change. The same update publishes [Encinitas Rewrote Its Impact Fees on July 20, 2026](/posts/encinitas-impact-fees-july-2026/) on the adopted $27.55 per sq ft schedule; an earlier unpublished draft's $20.58 per sq ft Development Services subtotal appears nowhere in Resolution 2026-34 and is withdrawn in that post.
+
+**Reason:** Pre-publication re-check on 23 Dec 2026 against the final nexus study and the statute text. The city post had followed the study's "750 square feet or larger" wording; state law exempts exactly 750 sq ft, as our [Encinitas fee page](/fees/encinitas/) already showed ($20,690 at 751 sq ft).
+
+**Source:** City of Encinitas, Citywide Development Impact Fee Nexus Study (Final, May 2026), adopted by Resolution 2026-34, effective 20 Jul 2026 — https://www.encinitasca.gov/home/showpublisheddocument/14188. Government Code section 66311.5(c)(1) — https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=66311.5
+
+**Live:** 23 Dec 2026.
+
 ### 14 December 2026 — Bay Area ranking rebuilt from verified fee rows: Palo Alto total and impact fee corrected
 
 **Changed:** [Bay Area ADU Fees Ranked](/posts/bay-area-adu-fees-ranked/) previously carried Palo Alto at a ~$303,000 modeled total with an $8,000–$20,000 impact-fee range and a parks rate of $18.65/sq ft. Those figures predated the Palo Alto city post's FY27 correction. The ranking now uses the verified modeled impact fee of $18,090 (FY27 sheet, proportional to a 2,000 sq ft primary dwelling), a parks rate of $18.75/sq ft, and the city post's ~$313,000 modeled total. San Francisco's impact-fee line is now stated as a documented $0 (Transportation Sustainability Fee starts above 20 units; SFPUC capacity charges $0 on single-family lots), its DBI permit line is shown as the ≈ $7,515 worked example from Table 1A-A, and its Planning Department review line is marked verify with city while that percentage rate is re-verified, replacing the combined ≈ $19,500 figure. Oakland's permit range ($12,800–$19,200) and San Jose's school, parkland, and planning lines are now labeled verify-with-city/district instead of being folded into totals, and the post ranks verified-fee subtotals separately from city-post modeled totals. The og/Pinterest image is regenerated with the corrected figures.
