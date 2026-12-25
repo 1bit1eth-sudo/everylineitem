@@ -1,11 +1,11 @@
 ---
 title: "Milpitas Building-Safety Fees, Effective November 2, 2026: The Tiered Table for ADUs"
 description: "Milpitas's adopted Schedule of User and Regulatory Fees (effective November 2, 2026) prices ADU plan review and inspection on a tiered table, not a flat fee. The full table, how to read it, an 800 sq ft worked total of $4,584.80, and the garage and tract rules."
-pubDatetime: 2026-12-11T01:00:00Z
+pubDatetime: 2026-12-24T21:00:00Z
 author: "Every Line Item"
 tags: ["milpitas", "building permit", "adu cost", "santa clara county", "2026"]
-draft: true
-verifiedPublished: "30 Oct 2026"
+draft: false
+verifiedPublished: "25 Dec 2026"
 lastVerified: "30 Oct 2026"
 nextReview: "Jan 2027"
 faqs:
@@ -17,7 +17,7 @@ faqs:
     answer: "The schedule lists a garage conversion at $1,371 and a detached garage/accessory structure at $1,457, both below the new-ADU building fees at comparable sizes. Tract or repetitive projects pay 25% of the original plan review fee with inspection the same as regular."
 ---
 
-> **Published:** 11 Dec 2026 · **Last verified:** 30 Oct 2026 · **Next review:** Jan 2027
+> **Published:** 25 Dec 2026 · **Last verified:** 30 Oct 2026 · **Next review:** Jan 2027
 
 Milpitas does not charge a flat building fee for ADUs. Its adopted Schedule of User and Regulatory Fees, effective **November 2, 2026**, prices plan review and inspection on a tiered table: each size tier carries a base fee, plus a charge for every additional 100 square feet. If you are budgeting a Milpitas ADU, this table — not a single number — is the document.
 
