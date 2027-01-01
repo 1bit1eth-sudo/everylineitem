@@ -1,11 +1,11 @@
 ---
 title: "Can You Sell an ADU Separately in California? AB 1033 Explained"
 description: "AB 1033 lets California cities and counties opt in to separate ADU sales — but only as condominiums, only with every lienholder's consent, and only where your city has adopted an ordinance. The state rule, the four requirements, and what San Diego County, San José, and Berkeley actually adopted."
-pubDatetime: 2026-12-13T01:00:00Z
+pubDatetime: 2026-12-31T21:00:00Z
 author: "Every Line Item"
 tags: ["adu law", "ab 1033", "selling adu", "california", "2026"]
-draft: true
-verifiedPublished: "3 Nov 2026"
+draft: false
+verifiedPublished: "1 Jan 2027"
 lastVerified: "3 Nov 2026"
 nextReview: "Jan 2027"
 ogImage: "https://everylineitem.com/images/pinterest/can-you-sell-adu-separately-ab-1033.png"
@@ -22,7 +22,7 @@ faqs:
     answer: "No. San Diego County's guidance states it plainly: AB 1033 'does not increase the number of dwelling units allowed per lot.' It changes how an existing ADU can be owned and sold, not how many units you may build."
 ---
 
-> **Published:** 13 Dec 2026 · **Last verified:** 3 Nov 2026 · **Next review:** Jan 2027
+> **Published:** 1 Jan 2027 · **Last verified:** 3 Nov 2026 · **Next review:** Jan 2027
 > Legislative summary, not legal advice. Changes are logged in [Corrections](/corrections/).
 
 The most common misunderstanding about AB 1033 is that it gives every California homeowner the right to sell an ADU on its own. It does not. What it does is narrower, and more useful for exactly that reason: it lets your city or county _choose_ to allow separate ADU sales, under state-set conditions. If your city hasn't opted in, the answer is no — no matter what the state law says.
@@ -46,7 +46,7 @@ The statute adds three more conditions: consumer notice about separate conveyanc
 
 ## What three early adopters actually did
 
-State law is only half the picture. The local ordinance is what you actually apply under, and the three documented adopters differ in instructive ways.
+State law is only half the picture. The local ordinance is what you actually apply under, and three early adopters differ in instructive ways. Other cities have adopted ordinances since — Sebastopol, for one, in early 2026 — so treat these three as worked examples, not the full list, and check your own city's ordinance first.
 
 ### San Diego County: the newest, and unincorporated-only
 
