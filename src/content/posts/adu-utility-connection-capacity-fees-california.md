@@ -1,11 +1,11 @@
 ---
 title: "ADU Utility Connection and Capacity Fees in California: When a City Can and Can't Charge"
 description: "Connection and capacity charges are not impact fees, so the 750 sq ft cliff and SB 1117 don't govern them. Government Code section 66311.5 sets a different test: conversions inside existing space owe nothing, new detached ADUs owe a charge proportionate to their burden — and never a full new-home charge."
-pubDatetime: 2026-12-16T01:00:00Z
+pubDatetime: 2027-01-01T21:00:00Z
 author: "Every Line Item"
 tags: ["adu law", "utilities", "connection fees", "capacity charges", "sb 1117", "california", "2026"]
-draft: true
-verifiedPublished: "16 Dec 2026"
+draft: false
+verifiedPublished: "2 Jan 2027"
 lastVerified: "4 Nov 2026"
 nextReview: "Jan 2027"
 faqs:
@@ -21,7 +21,7 @@ faqs:
     answer: "Not in the text of the section. Section 66311.5 speaks of a new or separate utility connection, not a freestanding right to a separate meter. Meter policy is set by the serving utility or city, so ask the utility directly — and do not budget a separate-meter capacity fee unless the utility confirms one applies to your configuration."
 ---
 
-> **Published:** 16 Dec 2026 · **Last verified:** 4 Nov 2026 · **Next review:** Jan 2027
+> **Published:** 2 Jan 2027 · **Last verified:** 4 Nov 2026 · **Next review:** Jan 2027
 > Statute text checked on leginfo.legislature.ca.gov on 4 Nov 2026. District figures are re-checked quarterly. Changes are logged in [Corrections](/corrections/). How we verify figures is on our [Methodology](/methodology/) page.
 
 The most expensive misunderstanding in ADU budgeting is a category error: treating every fee a utility charges as an "impact fee." It is not. California law puts utility connection fees and capacity charges in a separate bucket from impact fees, with a separate test — and the 750 sq ft cliff that dominates every ADU fee conversation does not apply to that bucket at all. A 600 sq ft detached ADU owes no impact fee, but it can still owe a sewer capacity charge. A garage conversion owes neither. The difference is the statute, not the size.
@@ -30,7 +30,7 @@ The most expensive misunderstanding in ADU budgeting is a category error: treati
 
 The governing section is **Government Code section 66311.5**. Many guides still cite section 66324 — that number was correct in 2025, when SB 477's recodification put the ADU fee rules there. SB 543 (Chapter 520, Statutes of 2025, effective January 1, 2026) renumbered section 66324 as section 66311.5, and the leginfo page carries that history on its face. If a guide cites section 66324 without the renumbering note, it is working from last year's numbering; the rules below are the current text, checked on leginfo on 4 November 2026.
 
-The section draws one definitional line that controls everything else: an "impact fee" does not include a connection fee or capacity charge. So the impact-fee rules — no impact fee at or under 750 sq ft, and from January 1, 2027, SB 1117's excess-area-only calculation for up to two ADUs — say nothing about what a water or sewer provider may charge for connecting the unit. Connection and capacity charges are governed by three subdivisions of the same section, and they turn on how the ADU was built.
+The section draws one definitional line that controls everything else: an "impact fee" does not include a connection fee or capacity charge. So the impact-fee rules — no impact fee at or under 750 sq ft, and since January 1, 2027, SB 1117's excess-area-only calculation for up to two ADUs — say nothing about what a water or sewer provider may charge for connecting the unit. Connection and capacity charges are governed by three subdivisions of the same section, and they turn on how the ADU was built.
 
 ## Bucket 1: inside existing space — no connection, no charge
 
@@ -61,7 +61,7 @@ The statute sets the test; districts set the numbers. Three published schedules 
 | --- | --- | --- |
 | West Valley Sanitation District (Campbell, Los Gatos, Monte Sereno, Saratoga) | ADU: $6,727 treatment-plant connection fee + $1,024 capacity fee; single-family: $10,786 + $1,642 (FY 2025–26 proposed budget) | The ADU figures sit materially below the single-family figures — proportionality in practice |
 | Napa Sanitation District | Capacity charge $12,211 per EDU (FY 2025–26); EDU factor 0.0 for JADUs, state-exempt ADUs, and ADUs not built with a new single-family dwelling | The (d)-bucket outcome printed as a factor: 0.0 |
-| Helix Water District (San Diego County area) | General new-meter capacity fees through Dec 31, 2026: 3/4″ meter $15,776; 1″ $25,848 (installation excluded) | What a *new* meter costs if one is required — these are general meter fees, not an ADU-specific schedule |
+| Helix Water District (San Diego County area) | General new-meter capacity fees on the schedule that ran through Dec 31, 2026 (now expired — confirm the 2027 schedule before budgeting): 3/4″ meter $15,776; 1″ $25,848 (installation excluded) | What a *new* meter costs if one is required — these are general meter fees, not an ADU-specific schedule |
 
 Two cautions on this table. First, the West Valley figures come from the district's FY 2025–26 proposed budget; confirm against the adopted schedule before budgeting a 2026–27 build. Second, the Napa table continues past the rows shown here, and the factor for a chargeable, separately connected detached ADU was not confirmed from the excerpt reviewed — this post prints only the verified 0.0 rows and does not state a Napa detached-ADU dollar figure. Do not let anyone quote you one from this post.
 
@@ -80,7 +80,7 @@ For the dollar ranges across cities rather than the legal test, see our companio
 | --- | --- | --- |
 | Within existing space (§ 66323(a)(1)): garage conversion, interior conversion | **No** — barred by § 66311.5(d) | **$0** — barred, except units built with a new single-family dwelling or separately conveyed under § 66342 |
 | New detached ADU (outside § 66323(a)(1)) | **May be required** — § 66311.5(e) | **Yes, but proportionate** — by sq ft or DFU values, capped at reasonable cost; never a full new-home charge by default |
-| Any ADU, for impact-fee purposes | — | Separate bucket: 750 sq ft exemption today; SB 1117 excess-area-only math from Jan 1, 2027 (up to two ADUs) — neither changes connection/capacity charges |
+| Any ADU, for impact-fee purposes | — | Separate bucket: 750 sq ft exemption today; SB 1117 excess-area-only math since Jan 1, 2027 (up to two ADUs) — neither changes connection/capacity charges |
 
 The one sentence to carry into a district office is the statute's proportionality cap: a charge on a detached ADU must be "proportionate to the burden of the proposed accessory dwelling unit." If the number on your bill cannot be traced to your unit's square feet or its fixture count, ask for the trace — that is the test the statute actually sets.
 
